@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Contas do Mês</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1b1b1b; max-width: 760px; margin: 0 auto; padding: 40px 20px; background: #f5f3ef; }
+    h1 { color: #1E1E22; }
+    h2 { color: #1E1E22; margin-top: 32px; border-bottom: 2px solid #e0d9d0; padding-bottom: 6px; }
+    a { color: #1E1E22; }
+    table { border-collapse: collapse; margin: 16px 0; }
+    th, td { border: 1px solid #e0d9d0; padding: 8px 14px; text-align: left; }
+    th { background: #efeae3; }
+    code { background: #efeae3; padding: 2px 6px; border-radius: 4px; }
+    .back { display: inline-block; margin-bottom: 20px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <a class="back" href="./">← Voltar</a>
+  <h1>Política de Privacidade — Contas do Mês</h1>
+  <p><strong>Última atualização:</strong> 28 de abril de 2026</p>
+
+  <p>Este aplicativo (<strong>Contas do Mês</strong>) foi desenvolvido por Rodrigo Campos como uma ferramenta pessoal de organização financeira. Sua privacidade é importante. Este documento descreve quais dados são tratados pelo app e como.</p>
+
+  <h2>1. Resumo</h2>
+  <ul>
+    <li>✅ <strong>Não coletamos</strong> seus dados pessoais em servidores próprios.</li>
+    <li>✅ Todas as suas contas, valores e datas ficam <strong>armazenados apenas no seu dispositivo</strong>.</li>
+    <li>✅ Não exigimos cadastro, login, e-mail ou nenhuma informação pessoal.</li>
+    <li>⚠️ Utilizamos o SDK do <strong>Google AdMob</strong> para exibir anúncios, que pode coletar identificadores de dispositivo para fins publicitários.</li>
+  </ul>
+
+  <h2>2. Dados armazenados localmente</h2>
+  <p>O aplicativo armazena, <strong>somente no seu dispositivo</strong> (via AsyncStorage), as seguintes informações fornecidas por você:</p>
+  <ul>
+    <li>Descrições, valores e dias de vencimento das contas.</li>
+    <li>Status de pagamento (pendente, pago, atrasado).</li>
+    <li>Mês ativo e identificadores internos das notificações agendadas.</li>
+  </ul>
+  <p>Esses dados <strong>nunca saem do seu dispositivo</strong>, exceto se você optar por exportá-los manualmente através do botão "Exportar backup" e compartilhá-los voluntariamente (e-mail, iCloud Drive, etc.).</p>
+  <p>Ao desinstalar o aplicativo, todos os dados locais são removidos pelo sistema operacional.</p>
+
+  <h2>3. Notificações</h2>
+  <p>O aplicativo agenda <strong>notificações locais</strong> no próprio dispositivo, processadas pelo iOS/Android. Nenhuma notificação remota (push) é enviada por servidores nossos.</p>
+
+  <h2>4. Anúncios e Google AdMob</h2>
+  <p>Para sustentar o desenvolvimento gratuito do app, utilizamos o <strong>Google AdMob</strong> para exibir anúncios (banners). O SDK do AdMob pode coletar:</p>
+  <ul>
+    <li>Identificador de publicidade do dispositivo (IDFA no iOS, AAID no Android).</li>
+    <li>Endereço IP, tipo de dispositivo, sistema operacional, idioma.</li>
+    <li>Eventos de exibição/clique nos anúncios.</li>
+  </ul>
+  <p>Essas informações são tratadas pelo Google de acordo com sua política de privacidade:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+    <li><a href="https://policies.google.com/technologies/ads" target="_blank">https://policies.google.com/technologies/ads</a></li>
+  </ul>
+
+  <h3>Controle do usuário</h3>
+  <ul>
+    <li><strong>iOS</strong>: ao abrir o app pela primeira vez, você verá um pedido de permissão (App Tracking Transparency). Você pode aceitar ou recusar. Se recusar, ainda verá anúncios, porém não personalizados.</li>
+    <li><strong>iOS</strong>: você pode revisar a permissão em <em>Ajustes → Privacidade e Segurança → Rastreamento</em>.</li>
+    <li><strong>Android</strong>: você pode redefinir o ID de publicidade ou optar por não receber anúncios personalizados em <em>Configurações → Google → Anúncios</em>.</li>
+  </ul>
+
+  <h2>5. Crianças</h2>
+  <p>O aplicativo <strong>não é direcionado a crianças menores de 13 anos</strong> e não coleta intencionalmente nenhum dado pessoal de menores.</p>
+
+  <h2>6. Permissões solicitadas</h2>
+  <table>
+    <tr><th>Permissão</th><th>Finalidade</th></tr>
+    <tr><td>Notificações</td><td>Lembretes locais sobre contas a vencer ou vencidas.</td></tr>
+    <tr><td>Tracking (iOS)</td><td>Permitir personalização de anúncios via AdMob.</td></tr>
+    <tr><td>Acesso a arquivos</td><td>Apenas para salvar/abrir o backup JSON quando você solicita.</td></tr>
+  </table>
+  <p>Nenhuma outra permissão (contatos, localização, câmera, microfone, etc.) é utilizada.</p>
+
+  <h2>7. Compartilhamento de dados</h2>
+  <p>Não compartilhamos seus dados com terceiros, exceto:</p>
+  <ul>
+    <li><strong>Google AdMob</strong>, conforme descrito na seção 4.</li>
+    <li><strong>Você</strong>, quando você mesmo escolhe exportar o backup e compartilhá-lo.</li>
+  </ul>
+
+  <h2>8. Alterações nesta política</h2>
+  <p>Esta política pode ser atualizada eventualmente. A versão mais recente estará sempre disponível neste mesmo endereço, com a data de atualização no topo do documento.</p>
+
+  <h2>9. Contato</h2>
+  <p>Para dúvidas, sugestões ou solicitações relacionadas a esta política, entre em contato em:</p>
+  <p>📧 <a href="mailto:rodrigocamposdf@gmail.com">rodrigocamposdf@gmail.com</a></p>
+
+  <hr style="margin-top: 40px;" />
+  <p style="color: #888; font-size: 0.9rem;"><em>Este aplicativo é fornecido "como está", sem garantias. Não nos responsabilizamos por decisões financeiras tomadas com base em informações exibidas pelo app. Sempre verifique seus extratos bancários oficiais.</em></p>
+</body>
+</html>
